@@ -1,0 +1,13 @@
+# Ignore all folders
+*/
+
+# Allow only files in root
+!*.py
+!*.txt
+!*.json
+!README.md
+!*.md
+
+# Ignore Python cache
+__pycache__/
+*.pyc

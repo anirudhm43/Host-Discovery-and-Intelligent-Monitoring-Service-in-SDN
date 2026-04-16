@@ -1,0 +1,12 @@
+{
+  "uptime_sec": 530.91,
+  "total_hosts": 13,
+  "active": 0,
+  "idle": 13,
+  "suspicious": 0,
+  "total_packet_in": 167,
+  "total_flows_installed": 10,
+  "avg_detection_time_sec": 86.0744,
+  "avg_flow_install_ms": 0.5791,
+  "switches_connected": 1
+}
