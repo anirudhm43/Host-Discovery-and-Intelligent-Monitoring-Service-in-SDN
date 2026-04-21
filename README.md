@@ -146,6 +146,9 @@ export EVENTLET_NO_GREENDNS=yes
 
   * **Expected:** "Host Discovery V3 — PRODUCTION controller started" and REST API running on port 8080.
 
+  ![Screenshot 1](image1.png)
+
+
 **Step 2: Start Topology (Terminal 2)**
 
 ```bash
@@ -154,6 +157,11 @@ sudo python3 topology.py --topo small
 ```
 
   * **Expected:** 10 hosts created, 1 switch (s1), Mininet CLI opens.
+  **T2**
+  ![Screenshot 2](image2.png)
+
+  **T1**
+  ![Screenshot 3](image3.png)
 
 **Step 3: Connectivity & Traffic**
 
@@ -161,18 +169,41 @@ sudo python3 topology.py --topo small
 mininet> pingall
 mininet> iperf h1 h2
 ```
+**Pingall**
+**T2**
+![Screenshot 4](image4.png)
+
+**T1**
+![Screenshot 5](image5.png)
+
+**iperf**
+![Screenshot 6](image6.png)
+
+
 
 **Step 4: Query Monitoring Data (Terminal 3)**
 
 ```bash
 # View discovered hosts
 curl http://127.0.0.1:8080/hosts
+```
+![Screenshot 7](image7.png)
 
+```bash
 # View global performance stats
 curl http://127.0.0.1:8080/stats
 ```
+![Screenshot 8](image8.png)
+
+**Step 7: Flow Table Size**
+```bash
+sudo ovs-ofctl dump-flows s1 
+```
+![Screenshot 9](image9.png)
+
 
 -----
+
 
 ### 🔴 MODE 2: HARDCORE TESTING (For Bonus Marks)
 
